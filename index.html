@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Alpha Meet - Real-Time App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🔴 Alpha Meet</h1>
+    <button onclick="startCall()">Start Camera</button>
+    <button onclick="shareScreen()">Share Screen</button>
+    <button onclick="toggleWhiteboard()">Whiteboard</button>
+</header>
+
+<main>
+
+    <div class="video-container">
+        <video id="localVideo" autoplay muted></video>
+        <video id="remoteVideo" autoplay></video>
+    </div>
+
+    <div id="whiteboard-container" class="hidden">
+        <canvas id="whiteboard"></canvas>
+        <button onclick="clearBoard()">Clear</button>
+    </div>
+
+    <div class="file-share">
+        <input type="file" id="fileInput">
+        <button onclick="sendFile()">Share File</button>
+        <p id="fileStatus"></p>
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
